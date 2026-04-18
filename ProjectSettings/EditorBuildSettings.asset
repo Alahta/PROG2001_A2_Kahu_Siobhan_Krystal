@@ -11,6 +11,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/KahuScenes/KahuGame.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/KahuScenes/Controls.unity
+    guid: 95b272826e1cbc142bfe3bb228279790
+  - enabled: 1
+    path: Assets/KahuScenes/Credits.unity
+    guid: 0249d196c102e3248acc025522e7b378
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

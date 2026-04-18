@@ -10,12 +10,12 @@ public class MainMenu : MonoBehaviour
 
     public void OpenControls()
     {
-        Debug.Log("Control button clicked");
+        SceneManager.LoadScene("Controls");
     }
 
     public void OpenCredits()
     {
-        Debug.Log("Credit button clicked");
+        SceneManager.LoadScene("Credits");
     }
 
     public void QuitGame()
